@@ -2,6 +2,16 @@
 Changelog for package rcf_fake_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.0.3 (2026-12-02)
+------------------
+* fix: 补齐各包漏声明的依赖，修复农场 deb 构建失败
+  rcf_common 用了 hardware_interface/yaml-cpp 但未声明，rcf_fake_driver 缺
+  pluginlib/rclcpp/yaml-cpp，rcf_standard_driver_interface 和
+  rcf_transmission_interface 缺 rclcpp，rcf_standard_hardware 缺 yaml-cpp。
+  bloom 生成的 Build-Depends 因此不完整，ros_buildfarm 的干净 chroot 里
+  find_package 失败。
+* Contributors: 廖伦稼
+
 0.0.2 (2026-11-16)
 ------------------
 * Feat/rm rcf driver control modes (`#13 <https://github.com/robot-control-frame/rcf_ros2/issues/13>`_)
