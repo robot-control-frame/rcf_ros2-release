@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>rcf_standard_hardware</name>
-  <version>0.0.2</version>
+  <version>0.0.3</version>
   <description>ros2_control system hardware interface for RCF servo-based robots, including a topic based IMU hardware component.</description>
 
   <maintainer email="liaolunjia@gmail.com">廖伦稼</maintainer>
@@ -12,6 +12,7 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <depend>yaml-cpp</depend>
   <depend>backward_ros</depend>
   <depend>rcf_hardware_interface</depend>
   <depend>hardware_interface</depend>
