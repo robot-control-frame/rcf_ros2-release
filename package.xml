@@ -1,6 +1,6 @@
 <package format="3">
   <name>rcf_standard_driver_interface</name>
-  <version>0.0.2</version>
+  <version>0.0.3</version>
   <description>Abstract driver plugin interface for RCF robots, covering servo enable/disable,
     servo/force-torque/IMU state and command exchange.</description>
 
@@ -12,6 +12,7 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <depend>rclcpp</depend>
   <depend>rcf_hardware_interface</depend>
 
   <export>
