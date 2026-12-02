@@ -2,6 +2,9 @@
 Changelog for package rcf_hardware_interface
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.0.3 (2026-12-02)
+------------------
+
 0.0.2 (2026-11-16)
 ------------------
 * Feat/rm rcf driver control modes (`#13 <https://github.com/robot-control-frame/rcf_ros2/issues/13>`_)
